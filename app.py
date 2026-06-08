@@ -1,1 +1,2 @@
-print("Hello from GitHub Actions!")
+name = "Prakash"
+print(f"Welcome {name}")
